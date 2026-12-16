@@ -1,0 +1,219 @@
+{
+  "ensemble": "Cand_A 12-model 3-family PLE8-TabM",
+  "official_test_final_balanced_mae": 0.6114,
+  "routing": {
+    "zero_dose_moaas": "recent5 3-seed mean",
+    "positive_dose_moaas": "equal 1:1:1 family mean of (recent5, c_mae, pac28)",
+    "direction_of_change": "argmax of equal 1:1:1 family probability mean of (recent5, c_mae, pac28)",
+    "discretization": "floor(clip(raw, 1, 5) + 0.5)"
+  },
+  "pac28_max_gap_samples": 2.1,
+  "total_checkpoints": 12,
+  "reference_submission_sha256": "7d51cc4f57193a0ded7d178dfaf749422c7b016ed9eae10105aa85a55dab4a0b",
+  "models": [
+    {
+      "family": "recent5",
+      "seed": 2027,
+      "epochs": 26,
+      "nested_cv_fold_epochs": [
+        22,
+        47,
+        31,
+        15,
+        17
+      ],
+      "features": 396,
+      "model_path": "recent5/seed2027/model.pt",
+      "preprocessor_path": "recent5/seed2027/refit_preprocessor.joblib",
+      "model_sha256": "3a3b30577e27e420e337361299272735a79117d76fb2ff722208f80136e199f9",
+      "preprocessor_sha256": "f786c853ea04adf36538e43300c9933bd3d01caa421fa2ae45873b74ac4b0432"
+    },
+    {
+      "family": "recent5",
+      "seed": 3027,
+      "epochs": 41,
+      "nested_cv_fold_epochs": [
+        15,
+        100,
+        63,
+        14,
+        12
+      ],
+      "features": 396,
+      "model_path": "recent5/seed3027/model.pt",
+      "preprocessor_path": "recent5/seed3027/refit_preprocessor.joblib",
+      "model_sha256": "e5252383cab29214d0730a3fc49d3eb01b41ac58bf0b4666a9715a45f0d46e5a",
+      "preprocessor_sha256": "da95be63362ef469bd8b4b668dc24508c75f4cfaf5e0438ac39c12df87436a8a"
+    },
+    {
+      "family": "recent5",
+      "seed": 4027,
+      "epochs": 41,
+      "nested_cv_fold_epochs": [
+        60,
+        61,
+        39,
+        12,
+        32
+      ],
+      "features": 396,
+      "model_path": "recent5/seed4027/model.pt",
+      "preprocessor_path": "recent5/seed4027/refit_preprocessor.joblib",
+      "model_sha256": "fdd31cac1285872034d30143fe4cc030c0dc027a38405b07bf19d88edeea0650",
+      "preprocessor_sha256": "cec025f9aea8c4f8f3b8372f7e87feb344f2b9d2bf7a5aee7ca7cd58c4f002d0"
+    },
+    {
+      "family": "c_mae",
+      "seed": 2027,
+      "epochs": 49,
+      "features": 288,
+      "model_path": "c_mae/seed2027/model.pt",
+      "preprocessor_path": "c_mae/seed2027/preprocessor.joblib",
+      "model_sha256": "821342e537ac990159831e424e5afebc2a2d9b7c9d1d5ad6e3ac3a4ff3cd9b9b",
+      "nested_cv_fold_epochs": [
+        53,
+        55,
+        63,
+        24,
+        49
+      ],
+      "preprocessor_sha256": "b534cc98c4906db025a6171e375499a4589d6849d96412723bf288779d9bf7b2"
+    },
+    {
+      "family": "c_mae",
+      "seed": 3027,
+      "epochs": 48,
+      "features": 288,
+      "model_path": "c_mae/seed3027/model.pt",
+      "preprocessor_path": "c_mae/seed3027/preprocessor.joblib",
+      "model_sha256": "4484d454381f6541bc3dda4b704a5e591b249f8b2e3af0861a4730904f05e04a",
+      "nested_cv_fold_epochs": [
+        68,
+        52,
+        32,
+        51,
+        38
+      ],
+      "preprocessor_sha256": "c6f497d6c31f271569452a9a891dc71f76f364e1edf7579d60829faa1dc244ff"
+    },
+    {
+      "family": "c_mae",
+      "seed": 4027,
+      "epochs": 51,
+      "features": 288,
+      "model_path": "c_mae/seed4027/model.pt",
+      "preprocessor_path": "c_mae/seed4027/preprocessor.joblib",
+      "model_sha256": "c37b0f19bcdd3ac61d94866a3f68f2ab81e7a7c5e1c944609df7a9f920307a0c",
+      "nested_cv_fold_epochs": [
+        52,
+        85,
+        64,
+        26,
+        26
+      ],
+      "preprocessor_sha256": "275ed9ce7627ba2320bccece80cb6a519d901f43f468046df38c4962824de465"
+    },
+    {
+      "family": "pac28",
+      "seed": 2027,
+      "epochs": 36,
+      "nested_cv_fold_epochs": [
+        50,
+        45,
+        29,
+        27,
+        31
+      ],
+      "features": 316,
+      "model_path": "pac28/seed2027/model.pt",
+      "preprocessor_path": "pac28/seed2027/preprocessor.joblib",
+      "model_sha256": "e53193b58c31f3857f20f752185838dec95b92f96c4faa70e5ef3f1144a659e7",
+      "preprocessor_sha256": "8858cac699072740da898e0c53880cdc2496213f3734c0867175e722c506d362"
+    },
+    {
+      "family": "pac28",
+      "seed": 3027,
+      "epochs": 44,
+      "nested_cv_fold_epochs": [
+        70,
+        51,
+        25,
+        43,
+        31
+      ],
+      "features": 316,
+      "model_path": "pac28/seed3027/model.pt",
+      "preprocessor_path": "pac28/seed3027/preprocessor.joblib",
+      "model_sha256": "48dcbaae7b570d940a314581db4e294e46840ad0431588cf5e774040baad1c2c",
+      "preprocessor_sha256": "853ba3497a8f8b486b54672f42b3ff87efecc8a89513a4f3ace9ce5b0fb21174"
+    },
+    {
+      "family": "pac28",
+      "seed": 4027,
+      "epochs": 36,
+      "nested_cv_fold_epochs": [
+        56,
+        28,
+        45,
+        25,
+        26
+      ],
+      "features": 316,
+      "model_path": "pac28/seed4027/model.pt",
+      "preprocessor_path": "pac28/seed4027/preprocessor.joblib",
+      "model_sha256": "e07e599633df06c86aeb696bdbf6b052a06b82a43bb5101fe83d5d22015d1902",
+      "preprocessor_sha256": "bf801d03241a4061b3968a285ae0b6b1042ae1bdf325f30c4ceb7af6e7dfe4e3"
+    },
+    {
+      "family": "pac28",
+      "seed": 5027,
+      "epochs": 38,
+      "nested_cv_fold_epochs": [
+        56,
+        39,
+        43,
+        21,
+        30
+      ],
+      "features": 316,
+      "model_path": "pac28/seed5027/model.pt",
+      "preprocessor_path": "pac28/seed5027/preprocessor.joblib",
+      "model_sha256": "95917f91f64372a9eace21aba726580bd20058051d83520fa731a17454084bc3",
+      "preprocessor_sha256": "6c91ca4c052d7a87ea6ab5ffc575a9868bbd42fe765a9abf64afd40b2e21153e"
+    },
+    {
+      "family": "pac28",
+      "seed": 6027,
+      "epochs": 43,
+      "nested_cv_fold_epochs": [
+        62,
+        48,
+        38,
+        25,
+        43
+      ],
+      "features": 316,
+      "model_path": "pac28/seed6027/model.pt",
+      "preprocessor_path": "pac28/seed6027/preprocessor.joblib",
+      "model_sha256": "8bc711c9c635d11b8ea603c7930b26756355c39601d2554e7a525978c193c455",
+      "preprocessor_sha256": "62dda09701f88385747b1acceee1f97f3379f192673646ed0e7e482308061d3f"
+    },
+    {
+      "family": "pac28",
+      "seed": 7027,
+      "epochs": 40,
+      "nested_cv_fold_epochs": [
+        28,
+        60,
+        47,
+        38,
+        26
+      ],
+      "features": 316,
+      "model_path": "pac28/seed7027/model.pt",
+      "preprocessor_path": "pac28/seed7027/preprocessor.joblib",
+      "model_sha256": "da328f0015f303676f5e87245739069a6ec3336f1277822134abde9eb306c350",
+      "preprocessor_sha256": "53fa21a0e791662f883a4737685441feb8435392b20e313848eab01bb0a3796e"
+    }
+  ]
+}

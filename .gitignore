@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+*.csv
+*.h5
+*.zip
+*.tar
+/data/
+/test_final/
+/expanded_dose_v1/
+/retrained_checkpoints/
